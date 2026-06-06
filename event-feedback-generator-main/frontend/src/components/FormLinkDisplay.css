@@ -1,0 +1,152 @@
+.result-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.success-message {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #d4edda;
+  border: 2px solid #28a745;
+  border-radius: 8px;
+}
+
+.success-message h2 {
+  color: #155724;
+  margin: 0 0 10px 0;
+}
+
+.success-message p {
+  color: #155724;
+  margin: 0;
+}
+
+.link-section {
+  margin-bottom: 30px;
+}
+
+.link-section label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #333;
+}
+
+.link-display {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.link-display input {
+  flex: 1;
+  min-width: 250px;
+  padding: 12px;
+  border: 2px solid #1c7ecb;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #f8f9fa;
+}
+
+.copy-btn,
+.open-btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.copy-btn {
+  background: #28a745;
+  color: white;
+}
+
+.copy-btn:hover {
+  background: #218838;
+}
+
+.open-btn {
+  background: #1c7ecb;
+  color: white;
+}
+
+.open-btn:hover {
+  background: #155a9a;
+}
+
+.questions-preview {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.questions-preview h3 {
+  color: #1c7ecb;
+  margin-bottom: 20px;
+}
+
+.questions-list {
+  display: grid;
+  gap: 20px;
+}
+
+.fixed-questions,
+.ai-questions {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  border-left: 4px solid #1c7ecb;
+}
+
+.fixed-questions h4,
+.ai-questions h4 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.questions-list ol {
+  margin: 0;
+  padding-left: 25px;
+}
+
+.questions-list li {
+  margin: 8px 0;
+  line-height: 1.6;
+  color: #555;
+}
+
+.question-type {
+  color: #666;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.reset-btn {
+  width: 100%;
+  padding: 15px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.reset-btn:hover {
+  background: #5a6268;
+  transform: translateY(-2px);
+}
